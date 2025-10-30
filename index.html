@@ -1,0 +1,15 @@
+import React from "react";
+import { Link } from "react-router-dom";
+
+export default function Navbar() {
+  return (
+    <nav className="bg-blue-700 text-white px-6 py-4 flex justify-between items-center">
+      <div className="font-bold text-xl">Manajemen Kelas</div>
+      <div className="space-x-6">
+        <Link to="/" className="hover:text-blue-200">Kelas</Link>
+        <Link to="/presensi" className="hover:text-blue-200">Presensi</Link>
+        <Link to="/nilai" className="hover:text-blue-200">Nilai</Link>
+      </div>
+    </nav>
+  );
+}
